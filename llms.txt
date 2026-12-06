@@ -1,0 +1,14 @@
+# a11y-kit
+
+> Accessibility semantics layer for the estate: platform-free semantic node model (role, name, states, relations), tree audit as a CI gate, AccessKit conversion behind a feature. The layer nobody funds, owned. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [a11y-kit](https://docs.rs/a11y-kit): v0.2.1, Accessibility semantics layer for the estate: platform-free semantic node model (role, name, states, relations), tree audit as a CI gate, AccessKit conversion behind a feature. The layer nobody funds, owned
+
+## Docs
+
+- [a11y-kit site](https://a11y-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/a11y-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
