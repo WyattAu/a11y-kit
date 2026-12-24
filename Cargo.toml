@@ -50,3 +50,6 @@ expect_used = "deny"
 panic = "deny"
 indexing_slicing = "deny"
 undocumented_unsafe_blocks = "deny"
+
+[profile.test]
+overflow-checks = true
