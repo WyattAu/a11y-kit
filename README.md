@@ -88,3 +88,14 @@ because a gate that cannot be acted on is not a gate.
 - Toolkits lower *into* this model; none of them own the gate.
 
 Licensed under MIT OR Apache-2.0.
+
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Requirements | `REQUIREMENTS.md` |
+| Crate manifest | `Cargo.toml` |
+| Dependency audit config | `deny.toml` |
+| Supply chain audits | `supply-chain/` |
+| Test suites | `tests/` |

@@ -1,0 +1,9 @@
+# a11y-kit
+
+> The accessibility semantics layer for the estate: the keystone nobody in the ecosystem funds (ADR-0004 §2; measured Oct 2026: AccessKit runs on one maintainer's spare time, has no web adapter, and *no project ships an a11y CI gate*).
+
+- [Cargo.toml](Cargo.toml)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [deny.toml](deny.toml)
+- [supply-chain](supply-chain/)
+- [tests](tests/)
