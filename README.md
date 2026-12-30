@@ -30,7 +30,7 @@ assert!(tree.audit().is_ok());
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.2.1</td><td></td></tr>
-<tr><td>downloads</td><td>852</td><td><sub>↑</sub></td></tr>
+<tr><td>downloads</td><td>856</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
 <tr><td>ci.pass_rate.30d</td><td>100.0 %</td><td><sub>=</sub></td></tr>
 <tr><td>ci.runs_completed.30d</td><td>33</td><td><sub>↑</sub></td></tr>
@@ -67,7 +67,7 @@ assert!(tree.audit().is_ok());
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| a11y-kit | 0.2.1 | 852 | 0 | 0 | n/a | 2 | false | false |
+| a11y-kit | 0.2.1 | 856 | 0 | 0 | n/a | 2 | false | false |
 </details>
 
 ```mermaid
@@ -92,7 +92,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| a11y-kit | 0.2.1 | 852 | 0 | 0 | n/a | 2 | false | false |
+| a11y-kit | 0.2.1 | 856 | 0 | 0 | n/a | 2 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
